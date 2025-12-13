@@ -16,11 +16,15 @@ const getProductById = async (req, res) => {
 }
 
 
-// Create Product
+// Create Product - work in progress
 const createProduct = async (req, res) => {
+    console.log(req.body)
+    console.log(req.file)
+    // console.log(req)
+    let prod = {}
     const product = new Product(req.body)
-    const productDb = await product.save()
-    res.status(201).json(productDb)
+    // const productDb = await product.save()
+    res.status(201).json("check")
 }
 
 // Updating product
